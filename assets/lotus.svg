@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+<defs>
+<linearGradient id="sky" x2="1" y2=".2"><stop stop-color="#082d35"/><stop offset=".55" stop-color="#105051"/><stop offset="1" stop-color="#6ea99b"/></linearGradient>
+<linearGradient id="petal" x2=".3" y2="1"><stop stop-color="#fff8da"/><stop offset="1" stop-color="#ee9c91"/></linearGradient>
+<pattern id="stars" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#c1efda" opacity=".23"/></pattern>
+<path id="leaf" d="M0 0 Q-51-43 0-112 Q51-43 0 0Z" fill="url(#petal)" stroke="#fffada" stroke-width="1.4"/>
+<path id="star" d="M0-12 Q0 0 10 0 Q0 0 0 12 Q0 0-10 0 Q0 0 0-12" fill="#fff3c8"/>
+<clipPath id="frame"><rect width="1200" height="340" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="340" fill="url(#sky)"/>
+<rect width="600" x="600" height="340" fill="url(#stars)"/>
+<circle cx="935" cy="145" r="106" fill="#ffedc3"/>
+<g fill="none" stroke="#f8edc2" opacity=".46"><circle cx="935" cy="145" r="122"/><circle cx="935" cy="145" r="141"/><circle cx="935" cy="145" r="178"/></g>
+<path fill="#569888" d="M530 310 Q710 117 865 201 T1200 110V340H530Z"/>
+<path fill="#236c68" d="M500 330 Q710 168 855 227 C980 276 1080 110 1200 168V340H500Z"/>
+<path fill="#0a3c45" d="M0 300 Q170 275 350 310 C630 355 650 183 883 247 S1130 211 1200 202V340H0Z"/>
+<path d="M-10 295 C330 220 426 425 749 258 S1050 331 1220 207" stroke="#9feacc" stroke-width="1.3" opacity=".38" fill="none"/><path d="M-10 301 C330 232 426 429 749 266 S1050 338 1220 214" stroke="#9feacc" stroke-width="1.3" opacity=".38" fill="none"/><path d="M-10 307 C330 244 426 433 749 274 S1050 345 1220 221" stroke="#9feacc" stroke-width="1.3" opacity=".38" fill="none"/><path d="M-10 313 C330 256 426 437 749 282 S1050 352 1220 228" stroke="#9feacc" stroke-width="1.3" opacity=".38" fill="none"/><path d="M-10 319 C330 268 426 441 749 290 S1050 359 1220 235" stroke="#9feacc" stroke-width="1.3" opacity=".38" fill="none"/><path d="M-10 325 C330 280 426 445 749 298 S1050 366 1220 242" stroke="#9feacc" stroke-width="1.3" opacity=".38" fill="none"/><path d="M-10 331 C330 292 426 449 749 306 S1050 373 1220 249" stroke="#9feacc" stroke-width="1.3" opacity=".38" fill="none"/><path d="M-10 337 C330 304 426 453 749 314 S1050 380 1220 256" stroke="#9feacc" stroke-width="1.3" opacity=".38" fill="none"/><path d="M-10 343 C330 316 426 457 749 322 S1050 387 1220 263" stroke="#9feacc" stroke-width="1.3" opacity=".38" fill="none"/><path d="M-10 349 C330 328 426 461 749 330 S1050 394 1220 270" stroke="#9feacc" stroke-width="1.3" opacity=".38" fill="none"/>
+<g transform="translate(935 254)"><use href="#leaf" transform="rotate(73) scale(1 0.93)"/><use href="#leaf" transform="rotate(-73) scale(1 0.93)"/><use href="#leaf" transform="rotate(47) scale(1 0.93)"/><use href="#leaf" transform="rotate(-47) scale(1 0.93)"/><use href="#leaf" transform="rotate(24) scale(1 0.93)"/><use href="#leaf" transform="rotate(-24) scale(1 0.93)"/><use href="#leaf" transform="rotate(0) scale(1 1.1)"/><path d="M-67-43 Q-8-47 0 0 Q8-47 67-43 Q41 8 0 0 Q-41 8-67-43" fill="url(#petal)" stroke="#fffae5"/></g>
+<g stroke="#f8dca6" stroke-linecap="round" stroke-width="2"><path d="M854 265h162m-122 10h79m-48 10h26"/></g>
+<use href="#star" x="735" y="92"/><use href="#star" x="1115" y="63"/><use href="#star" x="690" y="175"/>
+<g font-family="Arial,sans-serif"><text x="68" y="83" fill="#b5e9d4" font-size="20" letter-spacing="4">BUSINESS ANALYST</text>
+<text x="62" y="186" font-family="Georgia,serif" font-size="86" fill="#fff6e1">Thanh Ha Ho</text>
+<text x="68" y="242" fill="#d3efe4" font-size="29">HealthTech  ·  Data  ·  Automation</text></g>
+</g></svg>
