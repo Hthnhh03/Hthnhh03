@@ -2,9 +2,13 @@
 
 # Second Gift
 
-**Data analytics** · Team project
+**Predictive analytics · Deakin University · Client team project · 2026**
 
-Our team studied donor retention. **Which first-time donors are likely to give again within twelve months?** We compared predictive models and examined how much they relied on the year of the first gift.
+**Which first-time donors are likely to give again within twelve months?** Our team explored how a nonprofit could prioritise follow-up with people who made a one-off gift.
+
+I built a Python workflow to clean the data, explore giving patterns, engineer features and evaluate classification models. We translated the findings into outreach recommendations. Our team was selected to present the proposal to the client.
+
+The case below uses fictional records to explain one decision that affects the training data. The client dataset, model results and recommendations remain private.
 
 ## Defining the outcome
 
@@ -57,5 +61,3 @@ ORDER BY donor;
 3. Test on a later group of donors whose outcome window has closed.
 
 A useful follow-up would be to test an outreach strategy with a comparison group. Predicting who is likely to give again and measuring who responds to outreach are two different questions.
-
-<sub>The chart and SQL use fictional records. No client data or model results are shared here.</sub>

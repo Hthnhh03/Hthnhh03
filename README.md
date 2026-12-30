@@ -6,9 +6,22 @@ One question I like to ask during a review is *if we correct a measurement today
 
 ### Selected projects
 
-<p align="center">
-  <a href="https://github.com/Hthnhh03/Hthnhh03/blob/main/work/smartbite.md"><img src="./assets/smartbite.svg" width="31%" alt="SmartBite · Business analysis · How to avoid duplicate invoices"></a>&nbsp;&nbsp;<a href="https://github.com/Hthnhh03/Hthnhh03/blob/main/work/second-gift.md"><img src="./assets/second-gift.svg" width="31%" alt="Second Gift · Data analytics · Defining a 12-month observation window"></a>&nbsp;&nbsp;<a href="https://github.com/Hthnhh03/Hthnhh03/blob/main/work/nep.md"><img src="./assets/nep.svg" width="31%" alt="Nếp · Product design · Testing task recovery in an offline planner"></a>
-</p>
+[SmartBite](./work/smartbite.md) &nbsp; · &nbsp; [Second Gift](./work/second-gift.md) &nbsp; · &nbsp; [Nếp](./work/nep.md)
+
+<a href="https://github.com/Hthnhh03/Hthnhh03/blob/main/work/smartbite.md"><picture>
+  <source media="(max-width: 600px)" srcset="./assets/supply-sm.webp">
+  <img src="./assets/supply.webp" width="100%" alt="SmartBite · Business analysis · From demand forecasts to purchase orders">
+</picture></a>
+
+<a href="https://github.com/Hthnhh03/Hthnhh03/blob/main/work/second-gift.md"><picture>
+  <source media="(max-width: 600px)" srcset="./assets/giving-sm.webp">
+  <img src="./assets/giving.webp" width="100%" alt="Second Gift · Predictive analytics · Which first-time donors will give again?">
+</picture></a>
+
+<a href="https://github.com/Hthnhh03/Hthnhh03/blob/main/work/nep.md"><picture>
+  <source media="(max-width: 600px)" srcset="./assets/planner-sm.webp">
+  <img src="./assets/planner.webp" width="100%" alt="Nếp · Product design · An offline planner for daily tasks and goals">
+</picture></a>
 
 ### Skills &amp; tools
 

@@ -2,17 +2,41 @@
 
 # SmartBite
 
-**Business analysis** · Academic project
+**Business analysis · Deakin University · 2026**
 
-In SmartBite, I translated stakeholder needs into user stories and modelled invoice generation. One short instruction, **“Generate invoice,”** leaves a question open. If a user clicks twice because the first request is slow, should the system issue two invoices?
+A demand forecast tells a buyer how much stock they might need. **How much should they actually order?** The answer depends on stock already available and what suppliers have agreed to deliver.
 
-## A business rule to validate
+For SmartBite, I designed a proposed procurement workflow connecting demand forecasts, inventory and suppliers. I translated stakeholder needs into prioritised user stories and used BPMN and UML to describe the process and system interactions.
+
+## From a forecast to an order
+
+Here’s a simplified example I use to explain the requirements. Assume one delivery period, no safety stock and no minimum pack size.
+
+| Input | Quantity |
+| --- | ---: |
+| Forecast demand | 120 units |
+| Usable stock on hand | 35 units |
+| Confirmed delivery before the cut-off | 50 units |
+| **Proposed order** | **35 units** |
+
+If the supplier moves the shipment past the cut-off, the buyer needs **85 units** for this period. That one change raises two questions for the team. Which delivery status counts as confirmed? Who reviews an order when the shipment changes after approval?
+
+> **Proposed acceptance criterion**<br>
+> Given the buyer has 35 usable units and needs 120, when the only incoming delivery slips past the cut-off, the draft order should show 85 units and explain why it changed.
+
+The quantities and rule above are illustrative. A production rule would also need to account for pack sizes, reserved stock and the supplier’s lead time.
+
+## What happens after ordering?
+
+I also modelled invoice generation. If a user clicks twice because the first request is slow, should the system issue two invoices?
+
+### A business rule to validate
 
 Suppose the business allows only one active invoice per order. The first check is whether an active invoice already exists.
 
 ![Proposed flow. Return the existing invoice if one is active. Otherwise create a new one.](../assets/invoice-flow.svg)
 
-## From requirement to test
+### From requirement to test
 
 | Model | Question it helps answer |
 | --- | --- |
