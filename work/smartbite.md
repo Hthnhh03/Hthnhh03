@@ -1,29 +1,31 @@
 [← Back to Hà’s profile](https://github.com/Hthnhh03)
 
-<img align="right" width="24%" src="../assets/smartbite.webp" alt="SmartBite, a business analysis case study">
-
 # SmartBite
 
-*Academic project · Business analysis*
+**Business analysis** · Academic project
 
-In SmartBite, I translated stakeholder needs into user stories and modelled how the system generates an invoice. One short instruction, **“Generate invoice,”** turns out to hide several decisions.
+In SmartBite, I translated stakeholder needs into user stories and modelled invoice generation. One short instruction, **“Generate invoice,”** leaves a question open. If a user clicks twice because the first request is slow, should the system issue two invoices?
 
-## Reading the same request three ways
+## A business rule to validate
+
+Suppose the business allows only one active invoice per order. The first check is whether an active invoice already exists.
+
+![Proposed flow. Return the existing invoice if one is active. Otherwise create a new one.](../assets/invoice-flow.svg)
+
+## From requirement to test
 
 | Model | Question it helps answer |
 | --- | --- |
 | User story | Who needs the invoice, and what will they do with it? |
-| BPMN process | When is the order ready for invoicing, and who handles an exception? |
+| BPMN process | When is an order ready for invoicing, and who handles an exception? |
 | UML sequence diagram | Which component retrieves the order, creates the invoice and returns it to the user? |
 
-## A question I’d bring to a review
-
-Imagine someone clicks twice because the first request is slow. Should the second click issue another invoice or retrieve the first one?
-
-If the agreed rule is one active invoice per order, I would write the acceptance example this way.
+For a repeat request, I’d propose this acceptance criterion.
 
 > **Given** an order already has an active invoice,<br>
 > **when** the user requests the invoice again,<br>
-> **then** the system returns the existing invoice with the same number.
+> **then** the system returns the same invoice number and creates no additional invoice.
 
-That example gives a stakeholder a concrete rule to challenge and a tester a result they can check. It also leaves a separate question for the next conversation. Who can reissue a corrected invoice?
+### What if the requests overlap?
+
+If two requests arrive before either has saved an invoice, both could take the “No” branch. I’d test this case separately with the engineering team. After both requests finish, the order should have exactly one active invoice. I’d also confirm what the second user should see while the first request is still in progress.

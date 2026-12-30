@@ -1,20 +1,21 @@
 ![Hồ Thanh Hà · Business Analyst · HealthTech, Data and Automation](./assets/lotus.svg)
 
-**Hi, I’m Hà.** I’m a Business Analyst in Hanoi working on software for preventive healthcare. I map how people make decisions and test how software handles exceptions.
+**Hi, I’m Hà**, a Business Analyst in Hanoi working on preventive healthcare software. I map workflows, define data rules and turn exceptions into test scenarios.
 
-My favourite kind of question? *If we correct a measurement today, can we still explain what someone saw yesterday?*
+One question I like to ask during a review is *if we correct a measurement today, can we still explain what someone saw yesterday?*
 
-<h3 align="center"><img src="./assets/flourish.svg" width="68" alt=""> &nbsp; Selected work &nbsp; <img src="./assets/flourish.svg" width="68" alt=""></h3>
-
-<p align="center">
-  <a href="https://github.com/Hthnhh03/Hthnhh03/blob/main/work/nep.md"><img src="./assets/nep.webp" width="32%" alt="Nếp · Designing an offline planner"></a>&nbsp;<a href="https://github.com/Hthnhh03/Hthnhh03/blob/main/work/smartbite.md"><img src="./assets/smartbite.webp" width="32%" alt="SmartBite · Modelling an invoice workflow"></a>&nbsp;<a href="https://github.com/Hthnhh03/Hthnhh03/blob/main/work/second-gift.md"><img src="./assets/second-gift.webp" width="32%" alt="Second Gift · Analysing donor retention"></a>
-</p>
-
-<h3 align="center"><img src="./assets/flourish.svg" width="68" alt=""> &nbsp; Toolkit &nbsp; <img src="./assets/flourish.svg" width="68" alt=""></h3>
+### Selected projects
 
 <p align="center">
-  <strong>Business analysis</strong> &nbsp;·&nbsp; BPMN, UML, user stories, business rules, test scenarios<br>
-  <strong>Data</strong> &nbsp;·&nbsp; SQL, Python, Excel, Power BI, Tableau
+  <a href="https://github.com/Hthnhh03/Hthnhh03/blob/main/work/smartbite.md"><img src="./assets/smartbite.svg" width="31%" alt="SmartBite · Business analysis · How to avoid duplicate invoices"></a>&nbsp;&nbsp;<a href="https://github.com/Hthnhh03/Hthnhh03/blob/main/work/second-gift.md"><img src="./assets/second-gift.svg" width="31%" alt="Second Gift · Data analytics · Defining a 12-month observation window"></a>&nbsp;&nbsp;<a href="https://github.com/Hthnhh03/Hthnhh03/blob/main/work/nep.md"><img src="./assets/nep.svg" width="31%" alt="Nếp · Product design · Testing task recovery in an offline planner"></a>
 </p>
 
-<p align="center"><sub>Master of Business Analytics · Deakin University &nbsp; / &nbsp; Economics &amp; Finance · RMIT University</sub></p>
+### Skills &amp; tools
+
+**Business analysis** &nbsp;·&nbsp; BPMN, UML, user stories, acceptance criteria, test scenarios
+
+<p>
+  <img src="./assets/tool-sql.svg" alt="SQL" height="32"> <img src="./assets/tool-python.svg" alt="Python" height="32"> <img src="./assets/tool-excel.svg" alt="Excel" height="32"> <img src="./assets/tool-powerbi.svg" alt="Power BI" height="32"> <img src="./assets/tool-tableau.svg" alt="Tableau" height="32">
+</p>
+
+<sub>Master of Business Analytics · Deakin University &nbsp; / &nbsp; Economics &amp; Finance · RMIT University</sub>

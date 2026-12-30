@@ -1,26 +1,33 @@
 [← Back to Hà’s profile](https://github.com/Hthnhh03)
 
-<img align="right" width="24%" src="../assets/nep.webp" alt="Nếp, an offline planner">
-
 # Nếp
 
-*Personal project · Product design*
+**Product design** · Personal project
 
 I wanted a planner that could show me one small thing to do today without losing sight of a goal several months away. That became **Nếp**, an offline app that links daily tasks to longer plans.
 
-## Designing for the moment after a mistake
+## Recovering a task without losing newer work
 
-An offline planner has a particular problem. When something disappears, there may be no server copy to fall back on. I built two ways to recover work, each for a different situation.
+If I delete one task by mistake, restoring yesterday’s backup could undo everything I’ve done since. I designed two recovery options for different situations.
 
-| What happened | What the user can do |
+| Situation | Recovery option |
 | --- | --- |
 | I accidentally deleted a task. | Restore that single task from Trash within 30 days. |
 | I need my plan on another device. | Export a backup file and import it on the other device. |
 
-Restoring one task should leave the rest of the week untouched. Restoring a backup has a wider effect and can only recover what was saved at the time of export.
+![Concept mockup. Review test cases is restored from Trash to Today with its original goal, alongside the existing completed task.](../assets/restore.svg)
 
-## A test I care about
+## A recovery test
 
-Create a goal, link a task to it, delete the task and add a second task. Restore the first one. **Both tasks should now be visible**, and the restored task should still point to its original goal.
+1. Link **Review test cases** to the goal **Launch a prototype**.
+2. Delete the task, then add and complete **Map user flow**.
+3. Restore **Review test cases** from Trash.
 
-The interesting part of this test is the link. Seeing the title reappear is only half the check.
+| Check | Expected result |
+| --- | --- |
+| Restored task | Appears once in Today and disappears from Trash. |
+| Goal link | Still points to Launch a prototype. |
+| Newer work | Map user flow remains complete. |
+| Progress | Today shows one of two tasks complete. |
+
+A test that only looks for the restored task’s title would miss a broken goal link or a change to the newer task.
