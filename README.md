@@ -1,23 +1,20 @@
-![Thanh Ha Ho · Business Analyst · HealthTech, Data and Automation](./assets/lotus.svg)
+![Hồ Thanh Hà · Business Analyst · HealthTech, Data and Automation](./assets/lotus.svg)
 
-Hi, I’m **Hà**, a Business Analyst based in Hanoi. I work on preventive healthcare products, mapping how people make decisions and how data moves through a system.
+**Hi, I’m Hà.** I’m a Business Analyst in Hanoi working on software for preventive healthcare. I map how people make decisions and test how software handles exceptions.
 
-One question I keep coming back to is *what happens when the data changes?* If a measurement gets corrected today, I want the system to show the right value and still explain what someone saw yesterday.
+My favourite kind of question? *If we correct a measurement today, can we still explain what someone saw yesterday?*
 
-### Selected work
+<h3 align="center"><img src="./assets/flourish.svg" width="68" alt=""> &nbsp; Selected work &nbsp; <img src="./assets/flourish.svg" width="68" alt=""></h3>
 
-**Nếp** · Personal project  
-I designed an offline planner that connects daily tasks to longer goals. My favourite design challenge was making it easy to recover a deleted task or restore a backup.
+<p align="center">
+  <a href="https://github.com/Hthnhh03/Hthnhh03/blob/main/work/nep.md"><img src="./assets/nep.webp" width="32%" alt="Nếp · Designing an offline planner"></a>&nbsp;<a href="https://github.com/Hthnhh03/Hthnhh03/blob/main/work/smartbite.md"><img src="./assets/smartbite.webp" width="32%" alt="SmartBite · Modelling an invoice workflow"></a>&nbsp;<a href="https://github.com/Hthnhh03/Hthnhh03/blob/main/work/second-gift.md"><img src="./assets/second-gift.webp" width="32%" alt="Second Gift · Analysing donor retention"></a>
+</p>
 
-**SmartBite** · Business analysis  
-I mapped stakeholder needs to user stories and modelled the invoicing process in BPMN and UML, tracing each step from a user action to a system response.
+<h3 align="center"><img src="./assets/flourish.svg" width="68" alt=""> &nbsp; Toolkit &nbsp; <img src="./assets/flourish.svg" width="68" alt=""></h3>
 
-**Donor retention** · Team analytics project  
-My team explored what makes a first-time donor give again within a year. We compared predictive models and checked whether they were picking up patterns tied to the donation year.
+<p align="center">
+  <strong>Business analysis</strong> &nbsp;·&nbsp; BPMN, UML, user stories, business rules, test scenarios<br>
+  <strong>Data</strong> &nbsp;·&nbsp; SQL, Python, Excel, Power BI, Tableau
+</p>
 
-### Toolkit
-
-**Business analysis** &nbsp; · &nbsp; Process mapping, user stories, business rules, test scenarios  
-**Data** &nbsp; · &nbsp; SQL, Python, Excel, Power BI, Tableau
-
-<sub>Master of Business Analytics · Deakin University &nbsp; / &nbsp; Economics &amp; Finance · RMIT University</sub>
+<p align="center"><sub>Master of Business Analytics · Deakin University &nbsp; / &nbsp; Economics &amp; Finance · RMIT University</sub></p>
